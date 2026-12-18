@@ -17,7 +17,7 @@ function App() {
   const [image, setImage] = useState<string | null>(null);
   const [video, setVideo] = useState<string | null>(null);
   const [keypoints, setKeypoints] = useState<Keypoint[]>([]);
-  const [framesData, setFramesData] = useState<FrameData[]>([]);
+  const [, setFramesData] = useState<FrameData[]>([]);
   const [currentTab, setCurrentTab] = useState(0);
   const fileInputRef = useRef<HTMLInputElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
