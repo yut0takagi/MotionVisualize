@@ -2,8 +2,8 @@ import React from 'react';
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('骨格解析の画面を描画できる', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: '骨格解析アプリケーション' })).toBeInTheDocument();
+  expect(screen.getByRole('tab', { name: '画像解析' })).toBeInTheDocument();
 });
